@@ -1,0 +1,22 @@
+# Normalise line endings in the repository, keep Windows scripts usable.
+* text=auto eol=lf
+
+*.cmd text eol=crlf
+*.bat text eol=crlf
+*.ps1 text eol=crlf
+
+# binary assets
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.bin binary
+*.ply binary
+*.xlsx binary
+*.sqlite binary
+*.ttc binary
+*.exe binary
+*.zip binary
+
+# generated / vendored
+vendor/** linguist-vendored
+docs/images/*.png linguist-documentation

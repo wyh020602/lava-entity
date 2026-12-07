@@ -1,0 +1,271 @@
+{
+ "site": "site01",
+ "input": {
+  "path": "point_cloud_enu.ply",
+  "kind": "gaussian",
+  "n_points_raw": 1487663
+ },
+ "points": {
+  "n_input": 1487663,
+  "n_after_opacity": 794695,
+  "n_after_clean": 767664,
+  "footprint_m2": 2703.5272,
+  "density_pts_m2": 283.9490573647641,
+  "n_clean": 767664,
+  "n_points": 756615,
+  "bbox": [
+   [
+    -47.38999938964844,
+    -26.450000762939453,
+    -14.460000038146973
+   ],
+   [
+    15.979999542236328,
+    35.880001068115234,
+    -8.760000228881836
+   ]
+  ]
+ },
+ "surface": {
+  "cell_size": 0.1,
+  "domain_m2": 2497.83,
+  "valid_m2": 1798.93,
+  "grid": [
+   628,
+   638
+  ]
+ },
+ "entities": {
+  "n": 48,
+  "covered_m2": 150.42,
+  "covered_share": 8.36,
+  "n_relations": 47,
+  "by_class": {
+   "E00": 0,
+   "E01": 3,
+   "E02": 17,
+   "E03": 11,
+   "E04": 8,
+   "E05": 2,
+   "E06": 3,
+   "E07": 0,
+   "E08": 1,
+   "E09": 3
+  }
+ },
+ "detect": {
+  "depression": {
+   "area_min": 0.25,
+   "mask_dep4": 0.09,
+   "mask_dep8": 0.12,
+   "depth_gate": 1.2,
+   "e02_width_max": 1.35,
+   "e02_elong_min": 2.3,
+   "e02_len_min": 1.3,
+   "e02_depth_min": 0.07,
+   "e02_steep_min": 0.45,
+   "e01_len_min": 7.0,
+   "e01_width_min": 1.2,
+   "e01_width_max": 6.5,
+   "e01_depth_min": 0.18,
+   "e01_steep_min": 0.18,
+   "e06_width_min": 1.2,
+   "e06_width_max": 9.0,
+   "e06_depth_min": 0.15,
+   "e06_steep_min": 0.3,
+   "e06_elong_max": 2.8,
+   "e06_circ_min": 0.2
+  },
+  "bump": {
+   "area_min": 0.3,
+   "mask_bmp8": 0.05,
+   "mask_convexity": 0.05,
+   "e09_area_min": 0.8,
+   "e09_area_max": 25.0,
+   "e09_len_min": 0.9,
+   "e09_len_max": 6.0,
+   "e09_width_min": 0.7,
+   "e09_elong_max": 2.2,
+   "e09_circ_min": 0.45,
+   "e09_height_min": 0.05
+  },
+  "scarp": {
+   "slope_min": 18.0,
+   "convexity_min": 0.1,
+   "area_min": 1.5,
+   "e03_len_min": 3.0,
+   "e03_drop_min": 0.2,
+   "e03_slope_min": 20.0
+  },
+  "debris": {
+   "rough_anom_min": 0.01,
+   "rough_min": 0.042,
+   "slope_min": 15.0,
+   "slope_max": 44.0,
+   "context_cells": 25,
+   "area_min": 2.0,
+   "e04_anom_mean_min": 0.008,
+   "e04_rough_mean_max": 0.3
+  },
+  "patch": {
+   "rough_anom_max": -0.006,
+   "rough_max": 0.033,
+   "slope_max": 10.0,
+   "bright_anom_min": 0.004,
+   "area_min": 2.5,
+   "area_max": 120.0,
+   "e05_rough_mean_max": 0.03,
+   "e05_elong_max": 3.0
+  },
+  "terrace": {
+   "pair_distance": 6.0,
+   "orient_tol": 25.0,
+   "min_bands": 3
+  },
+  "ring": {
+   "mask_bmp15": 0.1,
+   "area_min": 8.0,
+   "inner_frac": 0.45,
+   "outer_frac": 0.72,
+   "ring_ratio_max": 0.35,
+   "e08_len_min": 6.0,
+   "e08_area_min": 15.0
+  }
+ },
+ "config": {
+  "site": {
+   "name": "site01",
+   "title": "PGSR-3DGS dense cloud, lava plateau test site"
+  },
+  "input": {
+   "path": "point_cloud_enu.ply",
+   "kind": "auto",
+   "min_opacity": 0.55
+  },
+  "features": {
+   "radius": 0.22,
+   "min_neighbours": 5,
+   "shell_half_width": 0.5,
+   "shell_passes": 2
+  },
+  "surface": {
+   "cell_size": 0.1,
+   "grow_cells": 2
+  },
+  "output": {
+   "dir": "results",
+   "formats": [
+    "geojson",
+    "sqlite",
+    "csv",
+    "xlsx",
+    "asc",
+    "hillshade",
+    "scene"
+   ],
+   "write_cloud": true,
+   "max_view_points": 0
+  },
+  "detect": {
+   "depression": {
+    "area_min": 0.25,
+    "mask_dep4": 0.09,
+    "mask_dep8": 0.12,
+    "depth_gate": 1.2,
+    "e02_width_max": 1.35,
+    "e02_elong_min": 2.3,
+    "e02_len_min": 1.3,
+    "e02_depth_min": 0.07,
+    "e02_steep_min": 0.45,
+    "e01_len_min": 7.0,
+    "e01_width_min": 1.2,
+    "e01_width_max": 6.5,
+    "e01_depth_min": 0.18,
+    "e01_steep_min": 0.18,
+    "e06_width_min": 1.2,
+    "e06_width_max": 9.0,
+    "e06_depth_min": 0.15,
+    "e06_steep_min": 0.3,
+    "e06_elong_max": 2.8,
+    "e06_circ_min": 0.2
+   },
+   "bump": {
+    "area_min": 0.3,
+    "mask_bmp8": 0.05,
+    "mask_convexity": 0.05,
+    "e09_area_min": 0.8,
+    "e09_area_max": 25.0,
+    "e09_len_min": 0.9,
+    "e09_len_max": 6.0,
+    "e09_width_min": 0.7,
+    "e09_elong_max": 2.2,
+    "e09_circ_min": 0.45,
+    "e09_height_min": 0.05
+   },
+   "scarp": {
+    "slope_min": 18.0,
+    "convexity_min": 0.1,
+    "area_min": 1.5,
+    "e03_len_min": 3.0,
+    "e03_drop_min": 0.2,
+    "e03_slope_min": 20.0
+   },
+   "debris": {
+    "rough_anom_min": 0.01,
+    "rough_min": 0.042,
+    "slope_min": 15.0,
+    "slope_max": 44.0,
+    "context_cells": 25,
+    "area_min": 2.0,
+    "e04_anom_mean_min": 0.008,
+    "e04_rough_mean_max": 0.3
+   },
+   "patch": {
+    "rough_anom_max": -0.006,
+    "rough_max": 0.033,
+    "slope_max": 10.0,
+    "bright_anom_min": 0.004,
+    "area_min": 2.5,
+    "area_max": 120.0,
+    "e05_rough_mean_max": 0.03,
+    "e05_elong_max": 3.0
+   },
+   "terrace": {
+    "pair_distance": 6.0,
+    "orient_tol": 25.0,
+    "min_bands": 3
+   },
+   "ring": {
+    "mask_bmp15": 0.1,
+    "area_min": 8.0,
+    "inner_frac": 0.45,
+    "outer_frac": 0.72,
+    "ring_ratio_max": 0.35,
+    "e08_len_min": 6.0,
+    "e08_area_min": 15.0
+   }
+  }
+ },
+ "outputs": [
+  "entities.geojson",
+  "lava_entities.sqlite",
+  "entities.csv",
+  "attribute_table.xlsx",
+  "dsm.asc",
+  "slope.asc",
+  "hillshade.png",
+  "hillshade.pgw",
+  "classes.png",
+  "points_classified.ply",
+  "scene/points.bin",
+  "scene/scene.json",
+  "entities.csv",
+  "metrics.json"
+ ],
+ "runtime_s": 99.9,
+ "versions": {
+  "python": "3.12.14",
+  "numpy": "2.3.5",
+  "pillow": "12.3.0"
+ }
+}

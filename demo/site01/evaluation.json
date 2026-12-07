@@ -1,0 +1,358 @@
+{
+ "site": "site01",
+ "n_points": 756615,
+ "mode": "one-at-a-time",
+ "surface_consistency": {
+  "n": 756615,
+  "bias_m": 0.0032,
+  "mad_m": 0.0185,
+  "rms_m": 0.0629,
+  "p95_m": 0.1077
+ },
+ "threshold_perturbation": [
+  {
+   "parameter": "depression.e06_depth_min",
+   "scale": 0.85,
+   "mean_iou": 1.0,
+   "min_iou": 1.0,
+   "iou_by_class": {
+    "E01": 1.0,
+    "E02": 1.0,
+    "E03": 1.0,
+    "E04": 1.0,
+    "E05": 1.0,
+    "E06": 1.0,
+    "E07": null,
+    "E08": 1.0,
+    "E09": 1.0
+   },
+   "n_entities_by_class": {
+    "E01": 3,
+    "E02": 23,
+    "E03": 11,
+    "E04": 8,
+    "E05": 2,
+    "E06": 4,
+    "E07": 0,
+    "E08": 1,
+    "E09": 3
+   }
+  },
+  {
+   "parameter": "depression.e06_depth_min",
+   "scale": 1.15,
+   "mean_iou": 1.0,
+   "min_iou": 1.0,
+   "iou_by_class": {
+    "E01": 1.0,
+    "E02": 1.0,
+    "E03": 1.0,
+    "E04": 1.0,
+    "E05": 1.0,
+    "E06": 1.0,
+    "E07": null,
+    "E08": 1.0,
+    "E09": 1.0
+   },
+   "n_entities_by_class": {
+    "E01": 3,
+    "E02": 23,
+    "E03": 11,
+    "E04": 8,
+    "E05": 2,
+    "E06": 4,
+    "E07": 0,
+    "E08": 1,
+    "E09": 3
+   }
+  },
+  {
+   "parameter": "depression.e02_elong_min",
+   "scale": 0.85,
+   "mean_iou": 0.973,
+   "min_iou": 0.787,
+   "iou_by_class": {
+    "E01": 1.0,
+    "E02": 0.787,
+    "E03": 0.999,
+    "E04": 1.0,
+    "E05": 1.0,
+    "E06": 1.0,
+    "E07": null,
+    "E08": 1.0,
+    "E09": 1.0
+   },
+   "n_entities_by_class": {
+    "E01": 3,
+    "E02": 34,
+    "E03": 11,
+    "E04": 8,
+    "E05": 2,
+    "E06": 4,
+    "E07": 0,
+    "E08": 1,
+    "E09": 3
+   }
+  },
+  {
+   "parameter": "depression.e02_elong_min",
+   "scale": 1.15,
+   "mean_iou": 0.975,
+   "min_iou": 0.797,
+   "iou_by_class": {
+    "E01": 1.0,
+    "E02": 0.797,
+    "E03": 1.0,
+    "E04": 1.0,
+    "E05": 1.0,
+    "E06": 1.0,
+    "E07": null,
+    "E08": 1.0,
+    "E09": 1.0
+   },
+   "n_entities_by_class": {
+    "E01": 3,
+    "E02": 17,
+    "E03": 11,
+    "E04": 8,
+    "E05": 2,
+    "E06": 4,
+    "E07": 0,
+    "E08": 1,
+    "E09": 3
+   }
+  },
+  {
+   "parameter": "bump.e09_circ_min",
+   "scale": 0.85,
+   "mean_iou": 0.843,
+   "min_iou": 0.0,
+   "iou_by_class": {
+    "E01": 1.0,
+    "E02": 1.0,
+    "E03": 1.0,
+    "E04": 1.0,
+    "E05": 1.0,
+    "E06": 1.0,
+    "E07": null,
+    "E08": 0.0,
+    "E09": 0.742
+   },
+   "n_entities_by_class": {
+    "E01": 3,
+    "E02": 23,
+    "E03": 11,
+    "E04": 8,
+    "E05": 2,
+    "E06": 4,
+    "E07": 0,
+    "E08": 0,
+    "E09": 4
+   }
+  },
+  {
+   "parameter": "bump.e09_circ_min",
+   "scale": 1.15,
+   "mean_iou": 1.0,
+   "min_iou": 1.0,
+   "iou_by_class": {
+    "E01": 1.0,
+    "E02": 1.0,
+    "E03": 1.0,
+    "E04": 1.0,
+    "E05": 1.0,
+    "E06": 1.0,
+    "E07": null,
+    "E08": 1.0,
+    "E09": 1.0
+   },
+   "n_entities_by_class": {
+    "E01": 3,
+    "E02": 23,
+    "E03": 11,
+    "E04": 8,
+    "E05": 2,
+    "E06": 4,
+    "E07": 0,
+    "E08": 1,
+    "E09": 3
+   }
+  },
+  {
+   "parameter": "scarp.e03_slope_min",
+   "scale": 0.85,
+   "mean_iou": 1.0,
+   "min_iou": 1.0,
+   "iou_by_class": {
+    "E01": 1.0,
+    "E02": 1.0,
+    "E03": 1.0,
+    "E04": 1.0,
+    "E05": 1.0,
+    "E06": 1.0,
+    "E07": null,
+    "E08": 1.0,
+    "E09": 1.0
+   },
+   "n_entities_by_class": {
+    "E01": 3,
+    "E02": 23,
+    "E03": 11,
+    "E04": 8,
+    "E05": 2,
+    "E06": 4,
+    "E07": 0,
+    "E08": 1,
+    "E09": 3
+   }
+  },
+  {
+   "parameter": "scarp.e03_slope_min",
+   "scale": 1.15,
+   "mean_iou": 1.0,
+   "min_iou": 1.0,
+   "iou_by_class": {
+    "E01": 1.0,
+    "E02": 1.0,
+    "E03": 1.0,
+    "E04": 1.0,
+    "E05": 1.0,
+    "E06": 1.0,
+    "E07": null,
+    "E08": 1.0,
+    "E09": 1.0
+   },
+   "n_entities_by_class": {
+    "E01": 3,
+    "E02": 23,
+    "E03": 11,
+    "E04": 8,
+    "E05": 2,
+    "E06": 4,
+    "E07": 0,
+    "E08": 1,
+    "E09": 3
+   }
+  },
+  {
+   "parameter": "debris.e04_rough_mean_max",
+   "scale": 0.85,
+   "mean_iou": 1.0,
+   "min_iou": 1.0,
+   "iou_by_class": {
+    "E01": 1.0,
+    "E02": 1.0,
+    "E03": 1.0,
+    "E04": 1.0,
+    "E05": 1.0,
+    "E06": 1.0,
+    "E07": null,
+    "E08": 1.0,
+    "E09": 1.0
+   },
+   "n_entities_by_class": {
+    "E01": 3,
+    "E02": 23,
+    "E03": 11,
+    "E04": 8,
+    "E05": 2,
+    "E06": 4,
+    "E07": 0,
+    "E08": 1,
+    "E09": 3
+   }
+  },
+  {
+   "parameter": "debris.e04_rough_mean_max",
+   "scale": 1.15,
+   "mean_iou": 1.0,
+   "min_iou": 1.0,
+   "iou_by_class": {
+    "E01": 1.0,
+    "E02": 1.0,
+    "E03": 1.0,
+    "E04": 1.0,
+    "E05": 1.0,
+    "E06": 1.0,
+    "E07": null,
+    "E08": 1.0,
+    "E09": 1.0
+   },
+   "n_entities_by_class": {
+    "E01": 3,
+    "E02": 23,
+    "E03": 11,
+    "E04": 8,
+    "E05": 2,
+    "E06": 4,
+    "E07": 0,
+    "E08": 1,
+    "E09": 3
+   }
+  },
+  {
+   "parameter": "ring.ring_ratio_max",
+   "scale": 0.85,
+   "mean_iou": 1.0,
+   "min_iou": 1.0,
+   "iou_by_class": {
+    "E01": 1.0,
+    "E02": 1.0,
+    "E03": 1.0,
+    "E04": 1.0,
+    "E05": 1.0,
+    "E06": 1.0,
+    "E07": null,
+    "E08": 1.0,
+    "E09": 1.0
+   },
+   "n_entities_by_class": {
+    "E01": 3,
+    "E02": 23,
+    "E03": 11,
+    "E04": 8,
+    "E05": 2,
+    "E06": 4,
+    "E07": 0,
+    "E08": 1,
+    "E09": 3
+   }
+  },
+  {
+   "parameter": "ring.ring_ratio_max",
+   "scale": 1.15,
+   "mean_iou": 1.0,
+   "min_iou": 1.0,
+   "iou_by_class": {
+    "E01": 1.0,
+    "E02": 1.0,
+    "E03": 1.0,
+    "E04": 1.0,
+    "E05": 1.0,
+    "E06": 1.0,
+    "E07": null,
+    "E08": 1.0,
+    "E09": 1.0
+   },
+   "n_entities_by_class": {
+    "E01": 3,
+    "E02": 23,
+    "E03": 11,
+    "E04": 8,
+    "E05": 2,
+    "E06": 4,
+    "E07": 0,
+    "E08": 1,
+    "E09": 3
+   }
+  }
+ ],
+ "summary": {
+  "protocol": "single gate moved by the scale factor, all others fixed",
+  "n_parameters": 6,
+  "mean_iou_median": 1.0,
+  "mean_iou_low": 0.843,
+  "worst_parameter": "bump.e09_circ_min"
+ },
+ "notes": "IoU is computed on the 0.10 m class raster against the shipped baseline run. Empty classes (no cells in either run) are reported as null and excluded from the mean. Ground-truth IoU against manual interpretation is a separate, annotation-dependent measurement and is not part of this command."
+}

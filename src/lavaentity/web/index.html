@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>lava-entity · 熔岩台地语义实体查看器</title>
+<link rel="stylesheet" href="./style.css" />
+<script type="importmap">
+  { "imports": { "three": "./vendor/three.module.js" } }
+</script>
+</head>
+<body>
+<header id="topbar">
+  <div class="brand">
+    <span class="logo"></span>
+    <div>
+      <div class="name">lava-entity</div>
+      <div class="sub">熔岩台地语义实体 · 点云 → 地理实体</div>
+    </div>
+  </div>
+  <div id="chips" class="chips"></div>
+  <nav class="tools">
+    <div class="seg" role="group" aria-label="视图">
+      <button data-view="iso" class="active">等轴测</button>
+      <button data-view="top">俯视</button>
+      <button data-view="south">南立面</button>
+    </div>
+    <button id="btnShot" title="保存当前视图 PNG">截图</button>
+    <button id="btnSql" title="属性库 SQL 控制台">SQL</button>
+    <a class="btn" href="/api/summary" target="_blank" title="REST API">API</a>
+  </nav>
+</header>
+
+<main>
+  <aside id="left">
+    <section class="panel">
+      <h2>语义图层 <span class="hint">点击色块开关</span></h2>
+      <div id="layers" class="layers"></div>
+      <div class="row tight">
+        <button id="btnAll" class="mini">全开</button>
+        <button id="btnEntitiesOnly" class="mini">仅实体</button>
+      </div>
+    </section>
+
+    <section class="panel">
+      <h2>着色</h2>
+      <div class="seg vertical" id="modes">
+        <button data-mode="0" class="active">语义类别</button>
+        <button data-mode="1">真彩色</button>
+        <button data-mode="2">高程</button>
+        <button data-mode="3">单个实体</button>
+      </div>
+      <label class="slider">点大小 <output id="outSize">1.4</output>
+        <input id="size" type="range" min="0.5" max="4" step="0.1" value="1.4" />
+      </label>
+      <label class="slider">不透明度 <output id="outOpa">1.00</output>
+        <input id="opa" type="range" min="0.15" max="1" step="0.05" value="1" />
+      </label>
+    </section>
+
+    <section class="panel">
+      <h2>剖切 <span class="hint">查看内部形态</span></h2>
+      <div class="seg">
+        <button data-clip="off" class="active">关</button>
+        <button data-clip="x">东西</button>
+        <button data-clip="z">南北</button>
+        <button data-clip="y">水平</button>
+      </div>
+      <input id="clip" type="range" min="0" max="1" step="0.01" value="0.55" />
+      <div class="stats" id="clipInfo"></div>
+    </section>
+
+    <section class="panel">
+      <h2>分类统计</h2>
+      <div id="classStats" class="stats"></div>
+    </section>
+  </aside>
+
+  <div id="viewport">
+    <canvas id="scene"></canvas>
+    <div id="hud" class="hud"></div>
+    <div id="hover" class="hover"></div>
+    <div id="minimapWrap">
+      <canvas id="minimap" width="200" height="200"></canvas>
+      <div class="mm-label">正射 · 山体阴影</div>
+    </div>
+    <div id="compass"><span>N</span></div>
+    <div id="legend" class="legend"></div>
+  </div>
+
+  <aside id="right">
+    <section class="panel detail">
+      <h2>实体详情 <span id="detailCode" class="code">—</span></h2>
+      <div id="detail" class="detailBody">
+        <p class="empty">在三维视图或下方列表中选择一个实体。</p>
+      </div>
+      <div id="relations" class="relations"></div>
+    </section>
+
+    <section class="panel list">
+      <h2>实体列表 <span id="entityCount" class="hint"></span></h2>
+      <div class="row">
+        <input id="search" type="search" placeholder="编码 / 类别 / 关键词" />
+        <select id="sort">
+          <option value="area">按面积</option>
+          <option value="depth">按深度</option>
+          <option value="code">按编码</option>
+        </select>
+      </div>
+      <div id="entityList" class="entityList"></div>
+    </section>
+  </aside>
+</main>
+
+<footer id="statusbar">
+  <span id="stCoords">—</span>
+  <span id="stPoints"></span>
+  <span id="stHint">左键旋转 · 滚轮缩放 · 右键平移 · 点击实体查看属性</span>
+  <span id="stFps" class="right"></span>
+</footer>
+
+<div id="modal" class="modal" hidden>
+  <div class="modalCard">
+    <header>
+      <h3>属性库 SQL 控制台</h3>
+      <button id="btnCloseSql" class="mini">关闭</button>
+    </header>
+    <p class="hint">对 <code>lava_entities.sqlite</code> 执行只读查询，等价于
+      <code>lava-entity query --sql "..."</code>。</p>
+    <div class="presets" id="presets"></div>
+    <textarea id="sqlText" spellcheck="false"></textarea>
+    <div class="row">
+      <button id="btnRunSql" class="primary">执行</button>
+      <span id="sqlStatus" class="hint"></span>
+    </div>
+    <div id="sqlResult" class="sqlResult"></div>
+  </div>
+</div>
+
+<script type="module" src="./app.js"></script>
+</body>
+</html>

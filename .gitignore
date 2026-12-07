@@ -1,0 +1,42 @@
+# data & heavy artefacts
+data/
+work/
+*.ply
+*.npz
+*.npy
+!samples/**/*.ply
+!demo/**/*.npy
+
+# python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+
+# os / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# large generated outputs are rebuilt by `lava-entity run`
+results/*/points_classified.ply
+results/*/work/
+
+# local config with absolute paths
+*.local.toml
+
+# build scratch
+build/
+
+
+# generated results (demo/ holds the committed bundle)
+results/
+docs/images/*.log.txt
+
